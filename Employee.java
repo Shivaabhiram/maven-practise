@@ -1,0 +1,1 @@
+package com.practice; public class Employee{int id;String name;double salary; public Employee(int i,String n,double s){id=i;name=n;salary=s;} public void display(){System.out.println(id+" "+name+" "+salary);}}

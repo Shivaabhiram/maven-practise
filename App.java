@@ -1,0 +1,1 @@
+package com.practice; public class App{public static void main(String[] a){Calculator c=new Calculator();System.out.println(c.add(2,3));new Employee(1,"Shiva",50000).display();}}
